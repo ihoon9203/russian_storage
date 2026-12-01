@@ -65,6 +65,8 @@
 - [`Ты знаешь?`와 `Вы знаете?` / Knowing and Register](examples/60-knowing-and-register.md)
 - [`по-`가 붙은 동사와 부사 / `по-` in Verbs and Adverbs](examples/61-po-prefix-and-adverbs.md)
 - [열쇠 `ключ`로 익히는 여섯 격 / Six Cases with `ключ`](examples/62-key-case-practice.md)
+- [비누와 거울 / Soap and Mirrors](examples/63-soap-and-mirror.md)
+- [`свободное`와 중성 일치 / Neuter Agreement with `свободное`](examples/64-svobodnoye-and-agreement.md)
 
 ## 기록 원칙
 
