@@ -10,8 +10,8 @@ Codex와 ChatGPT에서 공부한 러시아어 내용을 중복 없이 정리한 
 
 ## 정리 범위
 
-- 요청 범위: 2026-07-06 ~ 2026-12-01
-- 실제 확인된 학습 기록: 2026-07-20 ~ 2026-12-01
+- 요청 범위: 2026-07-06 ~ 2026-12-02
+- 실제 확인된 학습 기록: 2026-07-20 ~ 2026-12-02
 - 문서는 대화 순서가 아니라 필요한 항목만 작게 열 수 있도록 주제별로 분리
 
 ## 학습 원칙
@@ -24,7 +24,7 @@ Codex와 ChatGPT에서 공부한 러시아어 내용을 중복 없이 정리한 
 - 오답은 어휘와 문법으로 나눠 원인과 판단 기준을 함께 기록한다.
 - 한글 발음에는 강세용 특수기호를 넣지 않는다.
 
-최종 정리일: 2026-12-01
+최종 정리일: 2026-12-02
 
 ## 현재 학습 진도
 
@@ -69,5 +69,8 @@ Codex와 ChatGPT에서 공부한 러시아어 내용을 중복 없이 정리한 
 - [열쇠 `ключ`로 익히는 여섯 격](examples/62-key-case-practice.md)
 - [비누와 거울 — 손 씻기와 `смотреть в + 대격`](examples/63-soap-and-mirror.md)
 - [`свободное`와 중성 일치](examples/64-svobodnoye-and-agreement.md)
+- [외출 전 열쇠 찾기](examples/65-finding-a-key-before-leaving.md)
+- [열차 도착과 매표소에서 쓰는 격](examples/66-arrival-and-ticket-office.md)
+- [집에서 승차까지 4주 연습 계획](examples/67-home-to-train-practice-plan.md)
 - [교회 청소년 캠프 포스터 표현](examples/37-youth-bible-camp-program.md)
 - [여격 상태·시간·거리 표현](examples/38-dative-state-time-and-distance.md)
