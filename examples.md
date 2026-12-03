@@ -70,9 +70,11 @@
 - [외출 전 열쇠 찾기 / Finding a Key Before Leaving](examples/65-finding-a-key-before-leaving.md)
 - [열차 도착과 매표소 / Arrival and the Ticket Office](examples/66-arrival-and-ticket-office.md)
 - [집에서 승차까지 4주 연습 계획 / Home-to-Train Practice Plan](examples/67-home-to-train-practice-plan.md)
+- [명사와 대명사의 대격 어미 / Accusative Endings](examples/68-accusative-endings.md)
 
 ## 기록 원칙
 
 - 실제로 말할 법한 자연스러운 문장을 우선합니다.
 - 새 예문에 필요한 단어와 문법 설명이 없으면 해당 어휘·문법 문서에도 함께 추가합니다.
+- 격을 설명할 때는 [성·수와 실제 어미](cases/overview.md)를 함께 표시합니다.
 - 연결된 문장은 하나의 짧은 이야기처럼 시간순으로 배열합니다.
