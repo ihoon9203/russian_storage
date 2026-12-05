@@ -67,7 +67,7 @@
 - [열쇠 `ключ`로 익히는 여섯 격 / Six Cases with `ключ`](examples/62-key-case-practice.md)
 - [비누와 거울 / Soap and Mirrors](examples/63-soap-and-mirror.md)
 - [`свободное`와 중성 일치 / Neuter Agreement with `свободное`](examples/64-svobodnoye-and-agreement.md)
-- [외출 전 열쇠 찾기 / Finding a Key Before Leaving](examples/65-finding-a-key-before-leaving.md)
+- [외출 전 열쇠 찾기와 놓는 위치 / Finding and Setting Down a Key](examples/65-finding-a-key-before-leaving.md)
 - [열차 도착과 매표소 / Arrival and the Ticket Office](examples/66-arrival-and-ticket-office.md)
 - [집에서 승차까지 4주 연습 계획 / Home-to-Train Practice Plan](examples/67-home-to-train-practice-plan.md)
 - [명사와 대명사의 대격 어미 / Accusative Endings](examples/68-accusative-endings.md)

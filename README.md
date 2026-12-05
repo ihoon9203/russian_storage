@@ -10,8 +10,8 @@ Codex와 ChatGPT에서 공부한 러시아어 내용을 중복 없이 정리한 
 
 ## 정리 범위
 
-- 요청 범위: 2026-07-06 ~ 2026-12-03
-- 실제 확인된 학습 기록: 2026-07-20 ~ 2026-12-03
+- 요청 범위: 2026-07-06 ~ 2026-12-05
+- 실제 확인된 학습 기록: 2026-07-20 ~ 2026-12-05
 - 문서는 대화 순서가 아니라 필요한 항목만 작게 열 수 있도록 주제별로 분리
 
 ## 학습 원칙
@@ -25,7 +25,7 @@ Codex와 ChatGPT에서 공부한 러시아어 내용을 중복 없이 정리한 
 - 한글 발음에는 강세용 특수기호를 넣지 않는다.
 - 새 격 설명에는 [성·수와 실제 어미](cases/overview.md)를 함께 쓴다. 예를 들어 `рядом с зеркалом`은 `조격(단수 N: -ом)`이다.
 
-최종 정리일: 2026-12-03
+최종 정리일: 2026-12-05
 
 ## 현재 학습 진도
 
@@ -70,7 +70,7 @@ Codex와 ChatGPT에서 공부한 러시아어 내용을 중복 없이 정리한 
 - [열쇠 `ключ`로 익히는 여섯 격](examples/62-key-case-practice.md)
 - [비누와 거울 — 손 씻기와 `смотреть в + 대격`](examples/63-soap-and-mirror.md)
 - [`свободное`와 중성 일치](examples/64-svobodnoye-and-agreement.md)
-- [외출 전 열쇠 찾기](examples/65-finding-a-key-before-leaving.md)
+- [외출 전 열쇠 찾기 — 놓는 동작과 놓여 있는 위치](examples/65-finding-a-key-before-leaving.md)
 - [열차 도착과 매표소에서 쓰는 격](examples/66-arrival-and-ticket-office.md)
 - [집에서 승차까지 4주 연습 계획](examples/67-home-to-train-practice-plan.md)
 - [대격 어미 — 직접목적어, 목적지, 복수와 대명사](examples/68-accusative-endings.md)

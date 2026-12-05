@@ -22,3 +22,14 @@
 | `Там нет билета.` | 거기에 승차권이 없어. | [위치·방향](../vocabulary/location-and-direction.md), [교통·이동](../vocabulary/transport-and-movement.md) | [`нет + 생격`](../cases/genitive.md) |
 
 `ищу`는 이슈, `найду`는 나이두에 가깝다. `ищу`의 `shch` 표기는 [러시아어 `щ` 한 글자](../vocabulary/pronunciation-notes.md)를 뜻한다. `Вот оно.`에서 `оно`는 중성 명사 `зеркало`를 가리킨다.
+
+### 찾아낸 물건을 놓고 나가기
+
+| 러시아어 | 한국어 | 관련 어휘 | 문법 포인트 |
+|---|---|---|---|
+| `Я наконец нашла ключ.` | 드디어 열쇠를 찾았어. | [시간](../vocabulary/time.md), [집](../vocabulary/home.md) | [여성 과거 `нашла`](../grammar/10-past-tense.md), [대격(단수 M 무생물: `∅` 그대로)](../cases/accusative.md) |
+| `Я положила ключ на стол.` | 열쇠를 탁자 위에 놓았어. | [집](../vocabulary/home.md), [놓다](../vocabulary/restaurant-people-and-actions.md) | [`на + 대격`(단수 M 무생물: `стол`, `∅` 그대로)](../grammar/21-governed-cases.md) |
+| `Ключ лежит на столе.` | 열쇠가 탁자 위에 놓여 있어. | [집](../vocabulary/home.md), [집 내부·편안함](../vocabulary/home-interior-and-comfort.md) | [`на + 전치격`(단수 M: `стол → столе`, `-е`)](../cases/prepositional.md) |
+| `Она вышла из комнаты.` | 그녀는 방에서 나왔어. | [집](../vocabulary/home.md), [일과와 시간](../vocabulary/23-daily-routine-and-time.md) | [`из + 생격`(단수 F: `комната → комнаты`, `-а → -ы`)](../cases/genitive.md) |
+
+`положить`는 물건을 두는 동작을, `лежать`는 물건이 놓여 있는 상태를 나타낸다.
