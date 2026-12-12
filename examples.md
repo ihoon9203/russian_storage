@@ -71,6 +71,7 @@
 - [열차 도착과 매표소 / Arrival and the Ticket Office](examples/66-arrival-and-ticket-office.md)
 - [집에서 승차까지 4주 연습 계획 / Home-to-Train Practice Plan](examples/67-home-to-train-practice-plan.md)
 - [명사와 대명사의 대격 어미 / Accusative Endings](examples/68-accusative-endings.md)
+- [`Она здесь`와 `Она здесь ест` / Location, Eating, and Possession](examples/69-zdes-est-and-existence.md)
 
 ## 기록 원칙
 
