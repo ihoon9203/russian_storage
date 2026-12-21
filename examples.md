@@ -72,6 +72,10 @@
 - [집에서 승차까지 4주 연습 계획 / Home-to-Train Practice Plan](examples/67-home-to-train-practice-plan.md)
 - [명사와 대명사의 대격 어미 / Accusative Endings](examples/68-accusative-endings.md)
 - [`Она здесь`와 `Она здесь ест` / Location, Eating, and Possession](examples/69-zdes-est-and-existence.md)
+- [배를 사다와 누구의 물건인가 / Ships and Whose](examples/70-ships-and-whose.md)
+- [형용사 성별 어미와 난이도 / Adjective Gender and Difficulty](examples/71-adjective-gender-practice.md)
+- [장소 이름과 거주 기간 질문 / Places and Duration of Residence](examples/72-places-and-residence.md)
+- [배가 아프다·배고프다·의사 / Doctor and Hunger](examples/73-doctor-and-hunger.md)
 
 ## 기록 원칙
 

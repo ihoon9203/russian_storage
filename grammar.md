@@ -12,7 +12,7 @@
 - [12. 활용된 동사 + 동사원형 / Conjugated Verb and Infinitive](grammar/12-verb-and-infinitive.md)
 - [13. 좋아하다와 사랑하다 / Liking and Loving](grammar/13-likes-and-love.md)
 - [14. 언어와 국적 표현 / Language and Nationality](grammar/14-language-and-nationality.md)
-- [15. `какой`와 형용사형 의문사 / Adjectival Questions](grammar/15-question-adjective.md)
+- [15. `какой`, `чей`와 형용사형 의문사 / Adjectival Questions](grammar/15-question-adjective.md)
 - [16. 나이와 `год/года/лет` / Age Expressions](grammar/16-age.md)
 - [17. 제안, 존댓말과 반말 / Suggestions and Register](grammar/17-suggestions-and-register.md)
 - [18. 자주 쓰는 회화 패턴 / Conversation Patterns](grammar/18-conversation-patterns.md)
@@ -26,3 +26,4 @@
 - [29. `всего`, `только`, `с трудом` 구분 / Quantity, Restriction, and Difficulty](grammar/29-vsego-tolko-and-difficulty.md)
 - [30. 수량에 따른 `штука` 변화 / Counting Items with `штука`](grammar/30-counting-items.md)
 - [31. 소망을 나타내는 `да` / Optative `да`](grammar/31-optative-da.md)
+- [32. 형용사의 성·수별 주격 / Adjective Nominative Forms](grammar/32-adjective-nominative-forms.md)

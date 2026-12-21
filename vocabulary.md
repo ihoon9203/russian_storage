@@ -17,6 +17,7 @@
 - [집 관리·생활 동작](vocabulary/home-maintenance-and-household-actions.md)
 - [포장·출발 준비](vocabulary/packing-and-preparation.md)
 - [생활·존재](vocabulary/living-and-existence.md)
+- [신체·건강](vocabulary/body-and-health.md)
 - [직업·직장](vocabulary/work-and-professions.md)
 - [작업장·산업](vocabulary/workplaces-and-industries.md)
 - [학교·공부](vocabulary/school-and-study.md)
