@@ -76,6 +76,9 @@
 - [형용사 성별 어미와 난이도 / Adjective Gender and Difficulty](examples/71-adjective-gender-practice.md)
 - [장소 이름과 거주 기간 질문 / Places and Duration of Residence](examples/72-places-and-residence.md)
 - [배가 아프다·배고프다·의사 / Doctor and Hunger](examples/73-doctor-and-hunger.md)
+- [명사의 성·중성 형용사 복습 / Gender and Neuter Adjectives](examples/74-gender-and-neuter-practice.md)
+- [의사 직업·호칭 / Doctor Terms and Address](examples/75-doctor-terms-and-address.md)
+- [단어 첫머리의 р 발음 / Word-initial р](examples/76-initial-r-practice.md)
 
 ## 기록 원칙
 

@@ -56,3 +56,9 @@
 - 파스머의 러시아어 어원 사전은 `корабль`을 그리스어 `καράβιον`, `κάραβος`와 연결한다. 그리스어에서 갑각류를 가리키던 말이 선박에도 쓰였다. [파스머 어원 사전](https://gufo.me/dict/vasmer/корабль)
 - 영어 `caravel`(카라벨선) 또한 그리스어 계통의 어원으로 거슬러 올라가므로 `корабль`을 기억하는 연상법으로 쓸 수 있다. [American Heritage Dictionary](https://www.ahdictionary.com/word/search.html?q=caravel)
 - `Я купил корабль.` — 나는 배를 샀다. [교통·이동](transport-and-movement.md)
+
+### `врач`와 `доктор` — 의사·박사의 어원
+
+- 샨스키의 어원 사전은 `врач`를 옛 슬라브어 `вьрати`(말하다)에서 파생된 것으로 설명한다. 치료와 주문의 역사적 관계를 보여 주는 해석이다. 파스머 사전에는 현대 `врать`(거짓말하다)와의 관련성을 다르게 해석하는 견해도 실려 있다. [샨스키 어원 사전](https://lexicography.online/etymology/shansky/в/врач), [파스머 어원 사전: врать](https://terminy.info/russian-language/etymological-dictionary-fasmer/vrat)
+- `доктор`는 라틴어 `docēre`(가르치다)에서 나온 `doctor`(가르치는 사람)에서 독일어 또는 폴란드어를 거쳐 들어온 말로 설명된다. 영어 doctor도 라틴어 계통이다. [러시아어 어원 사전: доктор](https://lexicography.online/etymology/д/доктор)
+- `Она работает врачом.` — 그녀는 의사로 일한다. `Здравствуйте, доктор!` — 안녕하세요, 선생님. [직업·직장](work-and-professions.md)

@@ -21,6 +21,7 @@
 - [직업·직장](vocabulary/work-and-professions.md)
 - [작업장·산업](vocabulary/workplaces-and-industries.md)
 - [학교·공부](vocabulary/school-and-study.md)
+- [옷·소지품](vocabulary/24-clothing-and-belongings.md)
 - [개인정보](vocabulary/personal-information.md)
 - [동물](vocabulary/animals.md)
 - [러시아식 이름](vocabulary/names.md)
