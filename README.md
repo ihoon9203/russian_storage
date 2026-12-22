@@ -82,5 +82,6 @@ Codex와 ChatGPT에서 공부한 러시아어 내용을 중복 없이 정리한 
 - [명사의 성·중성 형용사 복습](examples/74-gender-and-neuter-practice.md)
 - [의사 직업·호칭](examples/75-doctor-terms-and-address.md)
 - [단어 첫머리의 р 발음](examples/76-initial-r-practice.md)
+- [о의 강세·단수와 복수 발음](examples/77-o-vowel-reduction-and-stress.md)
 - [교회 청소년 캠프 포스터 표현](examples/37-youth-bible-camp-program.md)
 - [여격 상태·시간·거리 표현](examples/38-dative-state-time-and-distance.md)

@@ -79,6 +79,7 @@
 - [명사의 성·중성 형용사 복습 / Gender and Neuter Adjectives](examples/74-gender-and-neuter-practice.md)
 - [의사 직업·호칭 / Doctor Terms and Address](examples/75-doctor-terms-and-address.md)
 - [단어 첫머리의 р 발음 / Word-initial р](examples/76-initial-r-practice.md)
+- [о의 강세·단수와 복수 발음 / Vowel Reduction and Stress](examples/77-o-vowel-reduction-and-stress.md)
 
 ## 기록 원칙
 
