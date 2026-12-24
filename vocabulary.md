@@ -78,5 +78,5 @@
 
 아래 문서는 어휘 카테고리가 아니라 학습 보조 자료입니다.
 
-- [발음 메모](vocabulary/pronunciation-notes.md)
+- [발음 메모 — 자음, 모음 약화, 형용사 강세](vocabulary/pronunciation-notes.md)
 - [어근·역사·문화 연결](vocabulary/roots-history-and-culture.md)

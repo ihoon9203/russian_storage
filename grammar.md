@@ -26,4 +26,4 @@
 - [29. `всего`, `только`, `с трудом` 구분 / Quantity, Restriction, and Difficulty](grammar/29-vsego-tolko-and-difficulty.md)
 - [30. 수량에 따른 `штука` 변화 / Counting Items with `штука`](grammar/30-counting-items.md)
 - [31. 소망을 나타내는 `да` / Optative `да`](grammar/31-optative-da.md)
-- [32. 형용사의 성·수별 주격 / Adjective Nominative Forms](grammar/32-adjective-nominative-forms.md)
+- [32. 형용사의 성·수별 주격과 강세 / Adjective Nominative Forms and Stress](grammar/32-adjective-nominative-forms.md)

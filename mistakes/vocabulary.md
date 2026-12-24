@@ -6,3 +6,4 @@
 
 - [1. 집과 공간](vocabulary/01-home-and-space.md)
 - [2. 명사의 단어·성별 연습](vocabulary/02-noun-gender-drill.md)
+- [3. 형용사 뜻과 명사 회상](vocabulary/03-adjective-recall.md)

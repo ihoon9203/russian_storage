@@ -24,4 +24,6 @@
 - 명사 발음 교정이 있었던 `вопрос`(바프로스), `песня`(페스냐)는 형용사 점수와 구분한다.
 - 11번 `хорошее время`는 출제 후 답안 미제출로 평가 대기다.
 
+이후 [12월 23일 말하기 연습](05-adjective-speaking-practice.md)에서 같은 표현을 다시 연습했다. 별도 회차로 기록했다.
+
 [형용사 주격 형태](../../grammar/32-adjective-nominative-forms.md), [명사 성 연습](../vocabulary/02-noun-gender-drill.md), [관련 예문](../../examples/74-gender-and-neuter-practice.md)

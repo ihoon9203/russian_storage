@@ -80,6 +80,8 @@
 - [의사 직업·호칭 / Doctor Terms and Address](examples/75-doctor-terms-and-address.md)
 - [단어 첫머리의 р 발음 / Word-initial р](examples/76-initial-r-practice.md)
 - [о의 강세·단수와 복수 발음 / Vowel Reduction and Stress](examples/77-o-vowel-reduction-and-stress.md)
+- [형용사 강세와 성별 일치 / Adjective Stress and Agreement](examples/78-adjective-stress-and-agreement.md)
+- [뜨거운 커피와 뜨거운 마음 / Temperature and Heart](examples/79-temperature-and-heart.md)
 
 ## 기록 원칙
 
