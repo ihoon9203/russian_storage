@@ -82,6 +82,10 @@
 - [о의 강세·단수와 복수 발음 / Vowel Reduction and Stress](examples/77-o-vowel-reduction-and-stress.md)
 - [형용사 강세와 성별 일치 / Adjective Stress and Agreement](examples/78-adjective-stress-and-agreement.md)
 - [뜨거운 커피와 뜨거운 마음 / Temperature and Heart](examples/79-temperature-and-heart.md)
+- [서수로 순서 말하기 / Ordinal Agreement](examples/80-ordinal-agreement.md)
+- [전체와 모두, всё와 все / Everything and Everyone](examples/81-whole-and-everyone.md)
+- [시계 주인과 위치 묻기 / Whose Watch and Where](examples/82-whose-watch-and-where.md)
+- [시각과 수량 묻기 / Time and Quantity](examples/83-asking-time-and-quantity.md)
 
 ## 기록 원칙
 

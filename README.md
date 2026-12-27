@@ -10,8 +10,8 @@ Codex와 ChatGPT에서 공부한 러시아어 내용을 중복 없이 정리한 
 
 ## 정리 범위
 
-- 요청 범위: 2026-07-06 ~ 2026-12-24
-- 실제 확인된 학습 기록: 2026-07-20 ~ 2026-12-23
+- 요청 범위: 2026-07-06 ~ 2026-12-27
+- 실제 확인된 학습 기록: 2026-07-20 ~ 2026-12-27
 - 문서는 대화 순서가 아니라 필요한 항목만 작게 열 수 있도록 주제별로 분리
 
 ## 학습 원칙
@@ -25,7 +25,7 @@ Codex와 ChatGPT에서 공부한 러시아어 내용을 중복 없이 정리한 
 - 한글 발음에는 강세용 특수기호를 넣지 않는다.
 - 새 격 설명에는 [성·수와 실제 어미](cases/overview.md)를 함께 쓴다. 예를 들어 `рядом с зеркалом`은 `조격(단수 N: -ом)`이다.
 
-최종 정리일: 2026-12-24
+최종 정리일: 2026-12-27
 
 ## 현재 학습 진도
 
@@ -85,5 +85,9 @@ Codex와 ChatGPT에서 공부한 러시아어 내용을 중복 없이 정리한 
 - [о의 강세·단수와 복수 발음](examples/77-o-vowel-reduction-and-stress.md)
 - [형용사 강세와 성별 일치](examples/78-adjective-stress-and-agreement.md) · [말하기 연습 기록](mistakes/grammar/05-adjective-speaking-practice.md)
 - [뜨거운 커피와 뜨거운 마음](examples/79-temperature-and-heart.md)
+- [서수로 순서 말하기](examples/80-ordinal-agreement.md)
+- [전체와 모두, всё와 все](examples/81-whole-and-everyone.md)
+- [시계 주인과 위치 묻기](examples/82-whose-watch-and-where.md)
+- [시각과 수량 묻기](examples/83-asking-time-and-quantity.md)
 - [교회 청소년 캠프 포스터 표현](examples/37-youth-bible-camp-program.md)
 - [여격 상태·시간·거리 표현](examples/38-dative-state-time-and-distance.md)
