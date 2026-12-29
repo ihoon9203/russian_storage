@@ -30,3 +30,6 @@
 - [33. 기수에서 서수 만들기 / Ordinal Patterns](grammar/33-ordinal-patterns.md)
 - [34. 전체와 모두, весь와 все / Whole and Everyone](grammar/34-whole-and-everyone.md)
 - [35. это와 эти, 내 시계와 내 것 / Demonstratives and Ownership](grammar/35-eto-and-ownership.md)
+- [36. 동사 7개의 현재형과 듣기 표현 / Seven Present-Tense Verbs](grammar/36-seven-present-verbs.md)
+- [37. тебя·тебе·тобой와 전치사 / Cases of ты](grammar/37-ty-and-cases.md)
+- [38. 문학 문장의 일치와 생략 / Agreement and Ellipsis in Literature](grammar/38-literary-sentences.md)

@@ -86,6 +86,12 @@
 - [전체와 모두, всё와 все / Everything and Everyone](examples/81-whole-and-everyone.md)
 - [시계 주인과 위치 묻기 / Whose Watch and Where](examples/82-whose-watch-and-where.md)
 - [시각과 수량 묻기 / Time and Quantity](examples/83-asking-time-and-quantity.md)
+- [숨 쉬기, 소리 듣기와 귀 기울이기 / Breathing, Hearing and Listening](examples/84-breathing-and-hearing.md)
+- [생각 말하기와 숙제하기 / Thinking, Homework and Speaking](examples/85-thinking-homework-and-speaking.md)
+- [이름 기억하기와 이 편지·이 노래 / Memory and Demonstratives](examples/86-memory-and-demonstratives.md)
+- [너를·너에게·너와 함께 / Talking About You](examples/87-ty-in-conversation.md)
+- [네게 있는 것과 위치·방향 / Possession, Place and Direction](examples/88-possession-and-prepositions.md)
+- [러시아 문학과 연설로 읽는 격 / Cases in Literature and Speeches](examples/89-literature-and-cases.md)
 
 ## 기록 원칙
 
