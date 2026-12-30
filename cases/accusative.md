@@ -45,6 +45,8 @@
 
 [명사·대명사 대격 예문](../examples/68-accusative-endings.md)에서 기본형과 실제 어미를 비교한다.
 
+`Я слушаю новую песню.` — 새 노래를 들어요. `новая → новую`와 `песня → песню`를 각각 확인한다. [형용사와 명사의 대격](../grammar/39-adjective-accusative.md) · [여성 목적어 연습](../examples/90-feminine-objects.md) · [생물·무생물 연습](../examples/91-animacy-and-objects.md)
+
 ## 추가 학습 패턴
 
 - `в + 대격` — ~안으로: `Я иду в комнату.`

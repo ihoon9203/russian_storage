@@ -92,6 +92,11 @@
 - [너를·너에게·너와 함께 / Talking About You](examples/87-ty-in-conversation.md)
 - [네게 있는 것과 위치·방향 / Possession, Place and Direction](examples/88-possession-and-prepositions.md)
 - [러시아 문학과 연설로 읽는 격 / Cases in Literature and Speeches](examples/89-literature-and-cases.md)
+- [여성 명사의 대격과 형용사](examples/90-feminine-objects.md)
+- [남성·중성·복수 목적어와 생물 구별](examples/91-animacy-and-objects.md)
+- [주어를 바꿔 말하는 타동사 18개](examples/92-subjects-and-objects.md)
+- [영화를 보다, 너를 바라보다, 눈에 보이다](examples/93-looking-and-seeing.md)
+- [작게 말하기와 큰 소리로 노래하기](examples/94-quiet-and-loud.md)
 
 ## 기록 원칙
 
