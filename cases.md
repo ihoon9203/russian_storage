@@ -10,7 +10,7 @@
 ## 격별 패턴
 - [생격 / Genitive](cases/genitive.md) — у, из, с, от, до, для, после, около, 관계 생격 등
 - [여격 / Dative](cases/dative.md) — к, по, 받는 사람, 감정·필요, помочь, позвонить 등
-- [대격 / Accusative](cases/accusative.md) — 직접목적어, в, на, за, под, через, 관용 동사 등 · [형용사와 명사 어미 비교](grammar/39-adjective-accusative.md)
+- [대격 / Accusative](cases/accusative.md) — 직접목적어, в, на, за, под, через, 관용 동사 등 · [형용사와 명사 어미 비교](grammar/39-adjective-accusative.md) · [друга와 автобус](examples/95-waiting-for-a-friend-or-bus.md)
 - [조격 / Instrumental](cases/instrumental.md) — с, рядом с, перед, за, под, над, между, 수단·시간 등
 - [전치격 / Prepositional](cases/prepositional.md) — в, на, о/об, при, 관용 동사 등
 

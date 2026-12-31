@@ -87,3 +87,4 @@
 - [타동사와 목적어](grammar/40-transitive-present.md) · [형용사의 대격](grammar/39-adjective-accusative.md)
 - [시선을 두다와 보이다](examples/93-looking-and-seeing.md) · [조용히와 큰 소리로](examples/94-quiet-and-loud.md)
 - [어근·역사·문화 연결](vocabulary/roots-history-and-culture.md)
+- [친구와 버스 기다리기](examples/95-waiting-for-a-friend-or-bus.md) · [교통·이동](vocabulary/transport-and-movement.md)

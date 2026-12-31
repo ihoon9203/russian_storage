@@ -10,7 +10,7 @@ Codex와 ChatGPT에서 공부한 러시아어 내용을 중복 없이 정리한 
 
 ## 정리 범위
 
-- 요청 범위: 2026-07-06 ~ 2026-12-30
+- 요청 범위: 2026-07-06 ~ 2026-12-31
 - 실제 확인된 학습 기록: 2026-07-20 ~ 2026-12-30
 - 문서는 대화 순서가 아니라 필요한 항목만 작게 열 수 있도록 주제별로 분리
 
@@ -25,7 +25,7 @@ Codex와 ChatGPT에서 공부한 러시아어 내용을 중복 없이 정리한 
 - 한글 발음에는 강세용 특수기호를 넣지 않는다.
 - 새 격 설명에는 [성·수와 실제 어미](cases/overview.md)를 함께 쓴다. 예를 들어 `рядом с зеркалом`은 `조격(단수 N: -ом)`이다.
 
-최종 정리일: 2026-12-30
+최종 정리일: 2026-12-31
 
 ## 현재 학습 진도
 
@@ -98,5 +98,6 @@ Codex와 ChatGPT에서 공부한 러시아어 내용을 중복 없이 정리한 
 - [형용사와 명사의 대격](grammar/39-adjective-accusative.md) · [여성 명사](examples/90-feminine-objects.md) · [생물과 무생물](examples/91-animacy-and-objects.md)
 - [타동사 18개 현재형](grammar/40-transitive-present.md) · [주어 바꾸기](examples/92-subjects-and-objects.md)
 - [바라보다와 보이다](examples/93-looking-and-seeing.md) · [조용히와 큰 소리로](examples/94-quiet-and-loud.md) · [색깔](vocabulary/colors.md)
+- [친구를 기다릴 때 왜 друга일까?](examples/95-waiting-for-a-friend-or-bus.md) · [버스](vocabulary/transport-and-movement.md)
 - [교회 청소년 캠프 포스터 표현](examples/37-youth-bible-camp-program.md)
 - [여격 상태·시간·거리 표현](examples/38-dative-state-time-and-distance.md)
