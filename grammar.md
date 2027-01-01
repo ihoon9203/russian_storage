@@ -33,5 +33,5 @@
 - [36. 동사 7개의 현재형과 듣기 표현 / Seven Present-Tense Verbs](grammar/36-seven-present-verbs.md)
 - [37. тебя·тебе·тобой와 전치사 / Cases of ты](grammar/37-ty-and-cases.md)
 - [38. 문학 문장의 일치와 생략 / Agreement and Ellipsis in Literature](grammar/38-literary-sentences.md)
-- [39. 대격에서 형용사와 명사의 어미 맞추기](grammar/39-adjective-accusative.md) · [друга와 автобус 비교](examples/95-waiting-for-a-friend-or-bus.md)
+- [39. 대격에서 형용사와 명사의 어미 맞추기](grammar/39-adjective-accusative.md) · [друга와 автобус 비교](examples/95-waiting-for-a-friend-or-bus.md) · [인칭별 대격 예문](examples/96-accusative-review.md)
 - [40. 목적어를 두고 타동사 18개 활용하기](grammar/40-transitive-present.md)

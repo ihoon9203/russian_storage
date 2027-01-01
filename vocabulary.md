@@ -88,3 +88,4 @@
 - [시선을 두다와 보이다](examples/93-looking-and-seeing.md) · [조용히와 큰 소리로](examples/94-quiet-and-loud.md)
 - [어근·역사·문화 연결](vocabulary/roots-history-and-culture.md)
 - [친구와 버스 기다리기](examples/95-waiting-for-a-friend-or-bus.md) · [교통·이동](vocabulary/transport-and-movement.md)
+- [질문하기](vocabulary/questions-and-amounts.md) · [연필·공책·편지로 연습하는 대격](examples/96-accusative-review.md)

@@ -17,6 +17,8 @@
 |---|---|---|---|---|
 | `Что ты делаешь?` | 뭐 하고 있어? | 슈또 띄 졜라예시 | [집안일](../vocabulary/home-maintenance-and-household-actions.md), [질문·수량](../vocabulary/questions-and-amounts.md) | [2인칭 단수 -ешь](../grammar/36-seven-present-verbs.md) |
 | `Я делаю уроки.` | 숙제하고 있어요. | 야 졜라유 우로키 | [집안일](../vocabulary/home-maintenance-and-household-actions.md), [학교·공부](../vocabulary/school-and-study.md) | [я → делаю](../grammar/36-seven-present-verbs.md), [M 무생물 복수 урок → уроки, -и](../cases/accusative.md) |
+| `Она делает уроки.` | 그녀는 숙제하고 있어요. | 아나 졜라옛 우로키 | [하다](../vocabulary/home-maintenance-and-household-actions.md), [숙제](../vocabulary/school-and-study.md) | [она → делает](../grammar/36-seven-present-verbs.md) · [M 무생물 복수 대격 урок → уроки, -и](../cases/accusative.md) |
+| `Мы делаем это вместе.` | 우리는 이걸 함께 해요. | 므이 졜라옘 에따 브몌스쩨 | [하다](../vocabulary/home-maintenance-and-household-actions.md), [это와 вместе](../vocabulary/location-and-direction.md) | [мы → делаем](../grammar/36-seven-present-verbs.md) · [это는 행동의 대상](../grammar/01-sentence-basics.md) |
 | `Это трудный урок.` | 어려운 수업이에요. | 에따 뜨루드늬 우로크 | [학교·공부](../vocabulary/school-and-study.md), [묘사·평가](../vocabulary/description-and-evaluation.md) | [M 단수 주격 -ый](../grammar/32-adjective-nominative-forms.md) |
 | `Это трудные уроки.` | 어려운 수업들이에요. | 에따 뜨루드늬예 우로키 | [학교·공부](../vocabulary/school-and-study.md), [묘사·평가](../vocabulary/description-and-evaluation.md) | [복수 주격 -ые](../grammar/32-adjective-nominative-forms.md), [M 복수 уроки, -и](../grammar/02-gender-and-agreement.md) |
 | `Что мы делаем?` | 우린 뭘 하는 거야? | 슈또 믜 졜라옘 | [집안일](../vocabulary/home-maintenance-and-household-actions.md), [질문·수량](../vocabulary/questions-and-amounts.md) | [мы → делаем](../grammar/36-seven-present-verbs.md) |
